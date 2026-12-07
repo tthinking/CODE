@@ -3,6 +3,8 @@
 This is the official implementation of the CODE model proposed in the paper ([CODE: Multimodal medical image fusion via conditional diffusion model](https://www.sciencedirect.com/science/article/pii/S0031320326024301)) with Pytorch.
 
 
+The <strong>Trained Model</strong> is [here](https://drive.google.com/file/d/1Qx9DPDdZ17uuyd2qhHlf0MtC_8ICMt18/view?usp=sharing).
+
 # Cite the paper
 If this work is helpful to you, please cite it as:</p>
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="@ARTICLE{Tang_2026_CODE,
